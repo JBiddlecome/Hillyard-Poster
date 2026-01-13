@@ -1,0 +1,171 @@
+{
+  "page1": [
+    {
+      "name": "Hillyard - Liquid Swabby\u00ae II Bowl Cleaner, 32 fl oz Bottle",
+      "sku": "HIL0010404",
+      "dilution": "N/A",
+      "dwell": "5\u201310 minutes",
+      "notes": "Flush and rinse out with water",
+      "use_cases": "Toilet bowl and urinals only",
+      "tags": [
+        "Restroom",
+        "Bowl cleaner",
+        "Do not dilute"
+      ]
+    },
+    {
+      "name": "Hillyard - Extra Strength CSP Cleaner",
+      "sku": "HIL0012504",
+      "dilution": "N/A",
+      "dwell": "10\u201315 minutes",
+      "notes": "Lightly scrub and rinse with water",
+      "use_cases": "Toilet bowl and sinks, counters, and fixtures (hard water stains)",
+      "tags": [
+        "Restroom",
+        "Hard-water stains",
+        "Do not dilute"
+      ]
+    },
+    {
+      "name": "Hillyard - Windo Clean+\u00ae Glass Cleaner, 1 gal Bottle",
+      "sku": "HIL0013806",
+      "dilution": "1:20 (6 oz / 1 gal water)",
+      "dwell": "N/A",
+      "notes": "N/A",
+      "use_cases": "Glass cleaner",
+      "tags": [
+        "Glass",
+        "Dilute"
+      ]
+    },
+    {
+      "name": "Hillyard - Re-Juv-Nal\u00ae Disinfectant Cleaner, 1 gal Bottle",
+      "sku": "HIL0016606",
+      "dilution": "2 oz / 1 gal water",
+      "dwell": "1\u201310 minutes",
+      "notes": "N/A",
+      "use_cases": "Disinfection, partitions, and deodorization. DO NOT MOP THE FLOORS WITH THIS.",
+      "tags": [
+        "Disinfectant",
+        "Dilute",
+        "No floor mopping"
+      ]
+    },
+    {
+      "name": "Hillyard - Suprox Concentrate",
+      "sku": "HIL0011006",
+      "dilution": "1:256 (0.5 oz / 1 gal water)",
+      "dwell": "N/A",
+      "notes": "Must use gloves!",
+      "use_cases": "Damp mopping, restrooms & grout",
+      "tags": [
+        "Restroom",
+        "Grout",
+        "PPE"
+      ]
+    },
+    {
+      "name": "Hillyard - Take Down, Deodorizer, Fresh & Clean, Liquid, 1 gal Bottle",
+      "sku": "HIL0046806",
+      "dilution": "N/A (drain maintenance)",
+      "dwell": "Overnight",
+      "notes": "Very last step. Do not mix with disinfectants, bleach, or ammonia.",
+      "use_cases": "Drain line maintenance: pour 4\u20136 oz directly into drain daily",
+      "tags": [
+        "Drain",
+        "Do not mix",
+        "Overnight"
+      ]
+    },
+    {
+      "name": "Hillyard - Assurance\u00ae Multi-Purpose Cleaner, 1 gal Bottle",
+      "sku": "HIL0015306",
+      "dilution": "Regular: 1:128 (1 oz / 1 gal water); Heavy: 1:32 (4 oz / 1 gal water)",
+      "dwell": "N/A",
+      "notes": "Do not use on glass",
+      "use_cases": "Multipurpose cleaner",
+      "tags": [
+        "General",
+        "Dilute"
+      ]
+    }
+  ],
+  "page2": [
+    {
+      "name": "Hillyard - Super Shine-All\u00ae Hard Floor Cleaner, 1 gal Bottle",
+      "sku": "HIL0014006",
+      "dilution": "1:42 (3 oz / 1 gal water)",
+      "dwell": "N/A",
+      "notes": "Damp mop, neutral floor cleaner",
+      "use_cases": "Gym floor, terrazzo natural stone",
+      "tags": [
+        "Floors",
+        "Neutral cleaner"
+      ]
+    },
+    {
+      "name": "Hillyard - Quick and Clean Super Hil-Tone\u00ae Dust Mop Treatment, 32 fl oz Bottle",
+      "sku": "HIL0101604",
+      "dilution": "N/A",
+      "dwell": "Overnight on dust mop",
+      "notes": "Apply treatment to dust mop at the end of the day and allow to fully dry hanging up overnight.",
+      "use_cases": "Dust mop treatment",
+      "tags": [
+        "Floors",
+        "Do not dilute",
+        "Overnight"
+      ]
+    },
+    {
+      "name": "Hillyard - clean Action\u00ae II Extraction Cleaner, 1 gal Bottle",
+      "sku": "HIL0090206",
+      "dilution": "1 oz / 1 gal hot water",
+      "dwell": "5\u201310 minutes",
+      "notes": "In pump sprayer. Spray on carpet. Allow dwell time before extraction.",
+      "use_cases": "Low foaming carpet extraction cleaner",
+      "tags": [
+        "Carpet",
+        "Extraction",
+        "Dilute"
+      ]
+    },
+    {
+      "name": "Hillyard - Carpet Spotter, 32 oz bottle",
+      "sku": "HIL0091004",
+      "dilution": "N/A",
+      "dwell": "1 minute",
+      "notes": "Apply to spot or stain, let set for 60 seconds, then blot and absorb with towel. Rinse with water or carpet extractor.",
+      "use_cases": "Carpet cleaner",
+      "tags": [
+        "Carpet",
+        "Spot"
+      ]
+    },
+    {
+      "name": "Hillyard - Nutri-Rinse",
+      "sku": "HIL0021906",
+      "dilution": "Carpet: 4 oz / 1 gal water",
+      "dwell": "N/A",
+      "notes": "Use in the carpet extractor to neutralize soap.",
+      "use_cases": "Carpet cleaner neutralizer (inside extractor)",
+      "tags": [
+        "Carpet",
+        "Neutralizer",
+        "Dilute"
+      ]
+    },
+    {
+      "name": "Hillyard - I-Force SM-1\u00ae Industrial Cleaner Degreaser, 1 gal Bottle",
+      "sku": "HIL0048706",
+      "dilution": "Light: 1 oz / 1 gal; Normal: 2 oz / 1 gal; Heavy: 6 oz / 1 gal; Heavy degreasing: 12 oz / 1 gal",
+      "dwell": "N/A",
+      "notes": "N/A",
+      "use_cases": "Industrial degreaser for floors",
+      "tags": [
+        "Floors",
+        "Degreaser",
+        "Dilute"
+      ]
+    }
+  ]
+}
